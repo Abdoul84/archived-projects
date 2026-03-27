@@ -1,0 +1,5 @@
+[
+  {"name": "Sadio Mané", "clubs": ["Al-Nassr"], "leagues": ["SPL"], "goals": 10, "assists": 5, "matches": 15},
+  {"name": "Nicolas Jackson", "clubs": ["Chelsea"], "leagues": ["PL"], "goals": 7, "assists": 3, "matches": 12},
+  {"name": "Pape Matar Sarr", "clubs": ["Tottenham"], "leagues": ["PL"], "goals": 2, "assists": 4, "matches": 14}
+]
